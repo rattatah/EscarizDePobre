@@ -16,6 +16,8 @@
 
 * Arquitetura Limpa: O Guia do Artesão para Estrutura e Design de Software - Autor (Robert C. Martin)
 
+* Building Event-Driven Microservices: Leveraging Organizational Data at Scale - Autor (Adam Bellemare)
+
 * Building Microservices: Designing Fine-Grained Systems - Autor (Sam Newman)
 
 * Building Multi-Tenant SaaS Architectures: Principles, Practices, and Patterns Using AWS - Autor (Tod Golding)
@@ -23,6 +25,8 @@
 * Fundamentos da Arquitetura de Software: Uma Abordagem de Engenharia - Autor (Mark Richards, Neal Ford)
 
 * Implementing Domain-Driven Design - Autor (Vaughn Vernon)
+
+* Kafka: The Definitive Guide - Real-Time Data and Stream Processing at Scale (2nd Edition) - Autor (Gwen Shapira, Todd Palino, Rajini Sivaram, Krit Petty)
 
 * RESTful Web API Patterns & Practices Cookbook - Autor (Mike Amundsen)
 
