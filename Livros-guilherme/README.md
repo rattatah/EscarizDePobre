@@ -24,6 +24,10 @@
 
 * LLM Engineer's Handbook: Master the Art of Engineering Large Language Models from Concept to Production - Autor (Paul Iusztin, Maxime Labonne)
 
+* Natural Language Processing with Transformers: Building Language Applications with Hugging Face - Autor (Lewis Tunstall, Leandro von Werra, Thomas Wolf)
+
+* Practical MLOps: Operationalizing Machine Learning Models - Autor (Noah Gift, Alfredo Deza)
+
 * Prompt Engineering for Generative AI - Autor (James Phoenix, Michael Taylor)
 
 * Prompt Engineering for LLMs: The Art and Science of Building Large Language Model-Based Applications - Autor (John Berryman, Albert Ziegler)
