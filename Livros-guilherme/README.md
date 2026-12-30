@@ -50,6 +50,8 @@
 
 ## Segurança da Informação & Pentest:
 
+* ISO 27001 Foundation - Study Guide: A Comprehensive Study Guide for ISO 27001 Foundation Certification - Autor (Erik Rorstorm)
+
 * Pentest em Redes Sem Fio - Autor (Daniel Moreno)
 
 * Técnicas de Invasão: Aprenda as técnicas usadas por hackers em invasões reais - Autor (Bruno Fraga)

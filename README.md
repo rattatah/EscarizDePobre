@@ -15,7 +15,7 @@
 | • [Liderança e Gestão de Equipe](#liderança-e-gestão-de-equipe) | Princípios e práticas de liderança e gestão de equipes na área de programação, incluindo habilidades de liderança, motivação, gestão de conflitos, entre outros |
 | • [Metodologias Ágeis Avançadas](#metodologias-ágeis-avançadas) | Conceitos avançados e práticas de metodologias ágeis, como Scrum, Kanban, Lean, entre outros, e sua aplicação em projetos de desenvolvimento de software |
 | • [Padrões e Design de Software](#padrões-e-design-de-software) | Conceitos e práticas de padrões e design de software, como princípios de design, usabilidade, experiência do usuário (UX), interfaces de usuário, padrões de projetos, entre outros |
-| • [Livros - Guilherme](#livros-guilherme) | Coleção dedicada com os 43 livros adicionados por Guilherme, cobrindo Inteligência Artificial & Agentes, Arquitetura de Software, Segurança & Pentest, Desenvolvimento Web, Banco de Dados, DevOps, Engenharia de Software e UX |
+| • [Livros - Guilherme](#livros-guilherme) | Coleção dedicada com os 44 livros adicionados por Guilherme, cobrindo Inteligência Artificial & Agentes, Arquitetura de Software, Segurança & Pentest, Desenvolvimento Web, Banco de Dados, DevOps, Engenharia de Software e UX |
 #
 ### Algoritmos e Estruturas de Dados
 
@@ -195,7 +195,7 @@
 <a id="livros-guilherme"></a>
 ### Livros - Guilherme
 
-> Coleção especial com os 43 livros adicionados por Guilherme, organizados por áreas de conhecimento e com links diretos para leitura.
+> Coleção especial com os 44 livros adicionados por Guilherme, organizados por áreas de conhecimento e com links diretos para leitura.
 
 #### Inteligência Artificial & Agentes
 
@@ -233,6 +233,7 @@
 
 | LIVRO | NOME | AUTOR |  STATUS | IDIOMA |
 | - | - | - | - | - |
+| [![capa do livro](.github/img/ISO%2027001%20Foundation%20-%20Study%20Guide.svg)](Livros-guilherme/ISO%2027001%20Foundation%20-%20Study%20Guide%20A%20Comprehensive%20Study%20Guide%20for%20ISO%2027001%20Foundation%20Certification%20%28Erik%20Rorstorm%29%20%28z-library.sk%2C%201lib.sk%2C%20z-lib.sk%29.pdf) | [ISO 27001 Foundation - Study Guide - A Comprehensive Study Guide for ISO 27001 Foundation Certification](Livros-guilherme/ISO%2027001%20Foundation%20-%20Study%20Guide%20A%20Comprehensive%20Study%20Guide%20for%20ISO%2027001%20Foundation%20Certification%20%28Erik%20Rorstorm%29%20%28z-library.sk%2C%201lib.sk%2C%20z-lib.sk%29.pdf) | Erik Rorstorm | ![STATUS](https://user-images.githubusercontent.com/98864503/232176474-b32dd53d-caeb-4053-9189-d8d07171d5d7.png) | ![IDIOMA](https://user-images.githubusercontent.com/98864503/232176386-56cfbf3a-27b5-40e6-bf86-892f8645cbc3.png) |
 | [![capa do livro](.github/img/Pentest%20em%20Redes%20Sem%20Fio.svg)](Livros-guilherme/Pentest%20em%20redes%20sem%20fio%20%28Daniel%20Moreno%29%20%28z-library.sk%2C%201lib.sk%2C%20z-lib.sk%29.pdf) | [Pentest em Redes Sem Fio](Livros-guilherme/Pentest%20em%20redes%20sem%20fio%20%28Daniel%20Moreno%29%20%28z-library.sk%2C%201lib.sk%2C%20z-lib.sk%29.pdf) | Daniel Moreno | ![STATUS](https://user-images.githubusercontent.com/98864503/232176474-b32dd53d-caeb-4053-9189-d8d07171d5d7.png) | ![IDIOMA](https://user-images.githubusercontent.com/98864503/232176253-313aac7b-b0c8-49f3-b234-10eeba6a2077.png) |
 | [![capa do livro](.github/img/T%C3%A9cnicas%20de%20Invas%C3%A3o.svg)](Livros-guilherme/T%C3%A9cnicas%20de%20Invas%C3%A3o%20Aprenda%20as%20t%C3%A9cnicas%20usadas%20por%20hackers%20em%20invas%C3%B5es%20reais%20%28Bruno%20Fraga%29%20%28z-library.sk%2C%201lib.sk%2C%20z-lib.sk%29.pdf) | [Técnicas de Invasão - Aprenda as técnicas usadas por hackers em invasões reais](Livros-guilherme/T%C3%A9cnicas%20de%20Invas%C3%A3o%20Aprenda%20as%20t%C3%A9cnicas%20usadas%20por%20hackers%20em%20invas%C3%B5es%20reais%20%28Bruno%20Fraga%29%20%28z-library.sk%2C%201lib.sk%2C%20z-lib.sk%29.pdf) | Bruno Fraga | ![STATUS](https://user-images.githubusercontent.com/98864503/232176474-b32dd53d-caeb-4053-9189-d8d07171d5d7.png) | ![IDIOMA](https://user-images.githubusercontent.com/98864503/232176253-313aac7b-b0c8-49f3-b234-10eeba6a2077.png) |
 | [![capa do livro](.github/img/Web%20Application%20Security.svg)](Livros-guilherme/Web%20Application%20Security%20Exploitation%20and%20Countermeasures%20for%20Modern%20Web%20Applications%20%282nd%20ed.%29%20%28Andrew%20Hoffman%29%20%28z-library.sk%2C%201lib.sk%2C%20z-lib.sk%29.pdf) | [Web Application Security - Exploitation and Countermeasures for Modern Web Applications](Livros-guilherme/Web%20Application%20Security%20Exploitation%20and%20Countermeasures%20for%20Modern%20Web%20Applications%20%282nd%20ed.%29%20%28Andrew%20Hoffman%29%20%28z-library.sk%2C%201lib.sk%2C%20z-lib.sk%29.pdf) | Andrew Hoffman | ![STATUS](https://user-images.githubusercontent.com/98864503/232176474-b32dd53d-caeb-4053-9189-d8d07171d5d7.png) | ![IDIOMA](https://user-images.githubusercontent.com/98864503/232176386-56cfbf3a-27b5-40e6-bf86-892f8645cbc3.png) |
