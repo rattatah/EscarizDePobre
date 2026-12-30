@@ -6,11 +6,27 @@
 
 * AI Engineering: Building Applications with Foundation Models - Autor (Chip Huyen)
 
-* Building Applications with AI Agents: Designing and Implementing Multi-Agent Systems - Autor (Michael Albada)
+* Build a Large Language Model (From Scratch) - Autor (Sebastian Raschka)
+
+* Building Applications with AI Agents: Designing and Implementing Multi-Agent Systems (Fifth Early Release) - Autor (Michael Albada)
+
+* Building Applications with AI Agents: Designing and Implementing Multiagent Systems - Autor (Michael Albada)
+
+* Building LLMs for Production: Enhancing LLM Abilities and Reliability with Prompting, Fine-Tuning, and RAG - Autor (Louis-François Bouchard, Louie Peters)
+
+* Designing Machine Learning Systems: An Iterative Process for Production-Ready Applications - Autor (Chip Huyen)
+
+* Designing Multi-Agent Systems: Principles, Patterns, and Implementation for AI Agents - Autor (Victor Dibia)
+
+* Hands-On Large Language Models: Language Understanding and Generation - Autor (Jay Alammar, Maarten Grootendorst)
 
 * Hands-On RAG for Production - Autor (Ofer Mendelevitch, Forrest Bao)
 
+* LLM Engineer's Handbook: Master the Art of Engineering Large Language Models from Concept to Production - Autor (Paul Iusztin, Maxime Labonne)
+
 * Prompt Engineering for Generative AI - Autor (James Phoenix, Michael Taylor)
+
+* Prompt Engineering for LLMs: The Art and Science of Building Large Language Model-Based Applications - Autor (John Berryman, Albert Ziegler)
 
 ## Arquitetura de Software & Microsserviços:
 
